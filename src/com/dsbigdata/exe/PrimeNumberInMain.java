@@ -2,6 +2,7 @@ package com.dsbigdata.exe;
 
 public class PrimeNumberInMain {
     public static void main(String[] args) {
+        System.out.println("输出200以内的素数");
         for (int i = 2; i <200 ; i++) {
             boolean isPrime = true;
             if  (i ==2){
@@ -17,6 +18,8 @@ public class PrimeNumberInMain {
             if (isPrime){
                 System.out.println(i);
             }
+
+
 
         }
     }
